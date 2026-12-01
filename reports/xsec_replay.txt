@@ -1,8 +1,8 @@
-# xsec_replay.py, run 2026-11-27
+# xsec_replay.py, run 2026-12-01
 frozen 2026-08-20, trained through 2026-03; checking for new months...
 test symbols dropped from panel: ['TESTA', 'TESTB', 'TESTC', 'ZVZZ.T', 'ZVZZT', 'ZWZZ.T', 'ZWZZT', 'ZXZZ.T'] (2539 rows)
-panel: 332 months  1,036,327 ticker-days  1348 names  19990301 -> 20261030
-overnight exclusions: 661 split-ratio gaps, 229 >40% backstop, 6228 across missing days
+panel: 333 months  1,039,321 ticker-days  1348 names  19990301 -> 20261130
+overnight exclusions: 671 split-ratio gaps, 231 >40% backstop, 6240 across missing days
     split BRK.B  20100121  x0.020
     split BKNG   20260401  x0.040
     split SOXS   20260305  x20.407
@@ -26,9 +26,9 @@ known-split verification (only rows whose ticker-day is in the panel):
     OK   NVDA   20210720  x0.249 detected
     OK   QQQ    20000320  x0.501 detected
 
-7 month(s) after the training cutoff 2026-03
+8 month(s) after the training cutoff 2026-03
 
-on: frozen model, 148 days (walk-forward reference +12.2 bps/day)
+on: frozen model, 168 days (walk-forward reference +12.2 bps/day)
   2026-04   +23.79 bps/day   +5.00%   IC +0.379
   2026-05   +24.40 bps/day   +4.88%   IC +0.141
   2026-06   +53.95 bps/day  +11.33%   IC +0.306
@@ -36,10 +36,11 @@ on: frozen model, 148 days (walk-forward reference +12.2 bps/day)
   2026-08   +34.85 bps/day   +7.32%   IC +0.408
   2026-09   +20.78 bps/day   +4.36%   IC +0.297
   2026-10  -119.53 bps/day  -26.30%   IC -0.524
-  since cutoff: +3.16 bps/day, total +4.68%
-  on since cutoff     +3.16 bps/d  t= 0.15  Sharpe  0.20  CAGR  -0.38%  maxDD  -24.3%  = -0.03%/mo
+  2026-11   +49.11 bps/day   +9.82%   IC +0.287
+  since cutoff: +8.63 bps/day, total +14.50%
+  on since cutoff     +8.63 bps/d  t= 0.36  Sharpe  0.44  CAGR  10.37%  maxDD  -30.9%  = +0.83%/mo
 
-on15: frozen model, 148 days (walk-forward reference +7.3 bps/day)
+on15: frozen model, 168 days (walk-forward reference +7.3 bps/day)
   2026-04   +48.29 bps/day  +10.14%   IC +0.452
   2026-05   +47.78 bps/day   +9.56%   IC +0.215
   2026-06   +19.54 bps/day   +4.10%   IC +0.142
@@ -47,5 +48,6 @@ on15: frozen model, 148 days (walk-forward reference +7.3 bps/day)
   2026-08   +21.84 bps/day   +4.59%   IC +0.238
   2026-09   +32.26 bps/day   +6.78%   IC +0.449
   2026-10  -106.07 bps/day  -23.34%   IC -0.383
-  since cutoff: +7.90 bps/day, total +11.69%
-  on15 since cutoff   +7.90 bps/d  t= 0.44  Sharpe  0.58  CAGR  15.04%  maxDD  -21.3%  = +1.17%/mo
+  2026-11   -13.10 bps/day   -2.62%   IC -0.200
+  since cutoff: +5.40 bps/day, total +9.07%
+  on15 since cutoff   +5.40 bps/d  t= 0.25  Sharpe  0.31  CAGR   3.80%  maxDD  -30.2%  = +0.31%/mo
